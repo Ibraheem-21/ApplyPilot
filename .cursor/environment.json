@@ -1,0 +1,5 @@
+{
+  "name": "ApplyPilot Dev",
+  "install": "bash scripts/setup-dev.sh",
+  "terminals": []
+}
