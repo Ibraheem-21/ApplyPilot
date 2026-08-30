@@ -1,0 +1,39 @@
+Ibraheem M. Hussain
+ibraheem.hussain@mail.utoronto.ca | (647) 656-1446 | LinkedIn | GitHub | Portfolio Website
+
+EDUCATION & AWARDS
+Honours Bachelor of Science, University of Toronto — Jun 2028 (Expected)
+Computer Science Specialist with a Focus in Artificial Intelligence - Arts & Science Internship (Co-op) Program
+- Coursework included: Structures & Algorithms, Computer Organization and Programming, Objects & Design.
+
+WORK EXPERIENCE
+Software Developer Intern — FGF Brands — Toronto, Ontario — May 2026 - Present
+- Developed AI-powered quality assurance solutions by building intelligent agents and Model Context Protocol (MCP) integrations to automate quality workflows and improve operational efficiency.
+- Engineered backend services using FastAPI to support AI agents, API integrations, and real-time communication between enterprise systems.
+- Designed and developed a React-based Quality Assurance Dashboard, creating responsive interfaces for monitoring quality metrics, inspection results, and AI-generated insights.
+
+Arrive Ready Computer Science Intern — University of Toronto, Faculty of Arts and Science — Toronto, Ontario — May 2025 - Aug 2025
+- Collaborated in a working group to build a Python NLP pipeline that analyzed 5K+ social media captions, comparing engagement metrics with readability and length to deliver insights with 99% accuracy.
+- Mentored incoming first-year Computer Science students through webinars and one-on-one guidance, providing course-planning advice and study strategies that helped over 50+ students transition smoothly into university life.
+- Coordinated and drafted 10+ outreach emails and resource guides for students and staff, demonstrating strong written communication and the ability to translate complex academic information into clear, actionable steps.
+
+PROJECTS
+TransitBeat | Python, JavaScript, FastAPI, GTFS, Cloudflare, Render
+- Worked on building and deploying a production TTC rider app covering 5 subway/LRT lines and 109 stations, used by 100+ people each day, ingesting official GTFS-Realtime alerts every 20 seconds through FastAPI on Render and serving the UI via Cloudflare Pages, with same-origin Workers proxying and a 10-second CDN cache.
+- Processed 60,000+ raw TTC delay records into 22,797 validated observations across 9 incident categories, then mapped live alerts to those buckets so riders see 10th–90th percentile resolution ranges and the chance a similar delay lasts ≥30 minutes.
+- Helped ship an interactive live map with per-station disruption/outage status, BFS station-to-station wayfinding, and saved My Trips routes that surface only alerts on a rider's path, plus scheduled arrivals for all 5 lines from an in-memory GTFS timetable (20-minute lookahead).
+
+RecipeIQ (TrendBaker) | React, TypeScript, Vite, Claude, OpenAI
+- Built RecipeIQ for the FGF Brands Internal Hackathon, an AI bakery-trend app with an interactive dashboard of 4 KPIs, 6-category momentum charts (up to +156%), and a live "Rising This Week" list of 6 products so operators can scan forecasts in one view.
+- Helped ship a data scraper pipeline (BakerCollector) that pulled Google Places reviews from 20+ Downtown Toronto bakeries/cafés, ran OpenAI sentiment/product extraction, and ranked 20 pastry trends with mention counts, store ratings, and sentiment scores with over 96% accuracy.
+- Integrated a Pro-gated AI chatbot (separate Next.js app) plus a Claude-powered Recipe Builder that turns selected ingredients into named concepts with 3–5 production steps.
+
+NBA Sports Analytics Platform | Java, Gemini AI, Clean Architecture, Git
+- Built a Java-based NBA sports analytics platform called "NBA Wizz" in a 6-person team, supporting search, filtering, comparison, sorting, and favourites across thousands of player-season records, with interactive JavaFX tables and performance graphs.
+- Designed and implemented 5+ core domain entities and use-case components (Player, Team, SeasonStats, Filters) following Clean Architecture, enabling scalable feature additions and robust error handling for incomplete or inconsistent data.
+- Integrated AI-generated insights and stat predictions via the Google Gemini API, generating on-demand summaries for players and teams while gracefully handling missing data, API errors, and inference failures with over 97% accuracy.
+
+SKILLS
+Programming Languages: Python, Java, HTML, CSS, JavaScript, R, SQL, TypeScript
+Tools and Libraries: MS Office Suite, Pandas, scikit-learn, NumPy, textstat, React, JavaFX, MCPs, FastAPI
+Developer Tools: Git, GitHub, Vercel, VS Code, Jupyter Notebook, Figma, Codex AI, Gemini AI, Linux

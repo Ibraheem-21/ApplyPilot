@@ -1,0 +1,80 @@
+{
+  "personal": {
+    "full_name": "Ibraheem M. Hussain",
+    "first_name": "Ibraheem",
+    "last_name": "Hussain",
+    "preferred_name": "Ibraheem",
+    "pronouns": "",
+    "email": "ibraheem.hussain@mail.utoronto.ca",
+    "password": "",
+    "phone": "(647) 656-1446",
+    "address": "3443 Artesian Drive",
+    "city": "Mississauga",
+    "province_state": "Ontario",
+    "country": "Canada",
+    "postal_code": "L5M 7K3",
+    "linkedin_url": "https://www.linkedin.com/in/ibraheem-hussain/",
+    "github_url": "https://github.com/Ibraheem-21",
+    "portfolio_url": "https://ibraheemhussain.app/",
+    "website_url": "https://ibraheemhussain.app/",
+    "referral_source": "LinkedIn"
+  },
+  "work_authorization": {
+    "legally_authorized_to_work": "Yes",
+    "require_sponsorship": "No",
+    "work_permit_type": ""
+  },
+  "availability": {
+    "earliest_start_date": "Immediately",
+    "available_for_full_time": "Yes",
+    "available_for_contract": "No"
+  },
+  "compensation": {
+    "salary_expectation": "70000",
+    "salary_currency": "CAD",
+    "salary_range_min": "60000",
+    "salary_range_max": "90000",
+    "currency_conversion_note": ""
+  },
+  "experience": {
+    "years_of_experience_total": "1",
+    "education_level": "Bachelor's Degree (In Progress)",
+    "current_job_title": "Software Developer Intern",
+    "current_company": "FGF Brands",
+    "target_role": "software engineering intern"
+  },
+  "education": {
+    "school": "University of Toronto",
+    "degree": "Honours Bachelor of Science",
+    "discipline": "Computer Science Specialist (Artificial Intelligence)",
+    "start_year": "2024",
+    "end_year": "2028",
+    "gpa": ""
+  },
+  "skills_boundary": {
+    "languages": ["Python", "Java", "JavaScript", "TypeScript", "SQL", "R", "HTML", "CSS"],
+    "frameworks": ["FastAPI", "React", "JavaFX"],
+    "devops": ["Git", "GitHub", "Vercel", "Cloudflare", "Render", "Linux"],
+    "databases": [],
+    "tools": ["Pandas", "NumPy", "scikit-learn", "Jupyter Notebook", "VS Code", "Figma", "MCPs", "Gemini AI"]
+  },
+  "resume_facts": {
+    "preserved_companies": ["FGF Brands", "University of Toronto"],
+    "preserved_projects": ["TransitBeat", "RecipeIQ", "NBA Wizz"],
+    "preserved_school": "University of Toronto",
+    "real_metrics": [
+      "99% accuracy on NLP pipeline analysis",
+      "100+ daily TransitBeat users",
+      "60,000+ TTC delay records processed",
+      "96% accuracy on pastry trend sentiment extraction",
+      "97% accuracy on Gemini AI insights"
+    ]
+  },
+  "eeo_voluntary": {
+    "gender": "Decline to self-identify",
+    "race_ethnicity": "Decline to self-identify",
+    "hispanic_latino": "Decline to self-identify",
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "I do not wish to answer"
+  }
+}

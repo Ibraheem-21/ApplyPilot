@@ -31,27 +31,30 @@ if ! command -v tectonic >/dev/null 2>&1; then
   sudo mv /tmp/tectonic /usr/local/bin/tectonic
 fi
 
-echo "==> Bootstrapping ~/.applypilot from examples (if missing)"
-APPLYPILOT_DIR="${APPLYPILOT_DIR:-${HOME}/.applypilot}"
-mkdir -p "${APPLYPILOT_DIR}"
+echo "==> Bootstrapping ~/.applypilot"
+if [[ -f "${REPO_ROOT}/ibraheem-setup/profile.json" ]]; then
+  bash "${REPO_ROOT}/scripts/bootstrap-ibraheem.sh"
+else
+  APPLYPILOT_DIR="${APPLYPILOT_DIR:-${HOME}/.applypilot}"
+  mkdir -p "${APPLYPILOT_DIR}"
 
-if [[ ! -f "${APPLYPILOT_DIR}/profile.json" ]]; then
-  cp "${REPO_ROOT}/profile.example.json" "${APPLYPILOT_DIR}/profile.json"
-  echo "    Created ${APPLYPILOT_DIR}/profile.json (edit with your details)"
-fi
+  if [[ ! -f "${APPLYPILOT_DIR}/profile.json" ]]; then
+    cp "${REPO_ROOT}/profile.example.json" "${APPLYPILOT_DIR}/profile.json"
+    echo "    Created ${APPLYPILOT_DIR}/profile.json (edit with your details)"
+  fi
 
-if [[ ! -f "${APPLYPILOT_DIR}/searches.yaml" ]]; then
-  cp "${REPO_ROOT}/src/applypilot/config/searches.example.yaml" "${APPLYPILOT_DIR}/searches.yaml"
-  echo "    Created ${APPLYPILOT_DIR}/searches.yaml"
-fi
+  if [[ ! -f "${APPLYPILOT_DIR}/searches.yaml" ]]; then
+    cp "${REPO_ROOT}/src/applypilot/config/searches.example.yaml" "${APPLYPILOT_DIR}/searches.yaml"
+    echo "    Created ${APPLYPILOT_DIR}/searches.yaml"
+  fi
 
-if [[ ! -f "${APPLYPILOT_DIR}/.env" ]]; then
-  cp "${REPO_ROOT}/.env.example" "${APPLYPILOT_DIR}/.env"
-  echo "    Created ${APPLYPILOT_DIR}/.env (add your GEMINI_API_KEY)"
-fi
+  if [[ ! -f "${APPLYPILOT_DIR}/.env" ]]; then
+    cp "${REPO_ROOT}/.env.example" "${APPLYPILOT_DIR}/.env"
+    echo "    Created ${APPLYPILOT_DIR}/.env (add your API key)"
+  fi
 
-if [[ ! -f "${APPLYPILOT_DIR}/resume.txt" && ! -f "${APPLYPILOT_DIR}/resume.tex" ]]; then
-  cat > "${APPLYPILOT_DIR}/resume.txt" <<'EOF'
+  if [[ ! -f "${APPLYPILOT_DIR}/resume.txt" && ! -f "${APPLYPILOT_DIR}/resume.tex" ]]; then
+    cat > "${APPLYPILOT_DIR}/resume.txt" <<'EOF'
 # Replace this placeholder with your real resume text.
 # Run: applypilot init
 # Or copy your resume: cp /path/to/resume.txt ~/.applypilot/resume.txt
@@ -59,13 +62,13 @@ if [[ ! -f "${APPLYPILOT_DIR}/resume.txt" && ! -f "${APPLYPILOT_DIR}/resume.tex"
 Software Engineer with experience building backend services, APIs, and data pipelines.
 Skills: Python, SQL, JavaScript, Docker, AWS.
 EOF
-  echo "    Created placeholder ${APPLYPILOT_DIR}/resume.txt"
+    echo "    Created placeholder ${APPLYPILOT_DIR}/resume.txt"
+  fi
 fi
 
 echo ""
 echo "==> Setup complete. Next steps:"
-echo "    1. Edit ~/.applypilot/.env and set GEMINI_API_KEY"
-echo "    2. Edit ~/.applypilot/profile.json with your personal info"
-echo "    3. Replace ~/.applypilot/resume.txt with your resume (or run: applypilot init)"
-echo "    4. Verify: applypilot doctor"
-echo "    5. Run pipeline: applypilot run discover"
+echo "    1. Edit ~/.applypilot/.env and set your API key"
+echo "    2. Verify: applypilot doctor"
+echo "    3. Browse results: applypilot dashboard"
+echo "    4. Run pipeline: applypilot run discover"
